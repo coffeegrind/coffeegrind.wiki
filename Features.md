@@ -1,4 +1,3 @@
-## Features
 - Settings page
   - start on startup option
 - custom CSS right-click menu
