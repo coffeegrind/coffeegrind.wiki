@@ -1,5 +1,4 @@
-## Roadmap
-We're currently in Beta.
+Where we're going
 
 ### 0.5.0
 - Project graphs and stats
